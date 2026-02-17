@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧧 新年快樂 Unmui！馬到功成 🐴</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 煙花畫布 -->
+    <canvas id="fireworks"></canvas>
+    
+    <!-- 紅包雨容器 -->
+    <div id="red-packet-rain"></div>
+    
+    <!-- 燈籠裝飾 -->
+    <div class="lanterns">
+        <div class="lantern left">
+            <div class="lantern-body">
+                <span>福</span>
+            </div>
+            <div class="lantern-tassel"></div>
+        </div>
+        <div class="lantern right">
+            <div class="lantern-body">
+                <span>春</span>
+            </div>
+            <div class="lantern-tassel"></div>
+        </div>
+    </div>
+    
+    <!-- 主內容區 -->
+    <main class="main-content">
+        <!-- 標題區 -->
+        <header class="header">
+            <h1 class="title glow-text">
+                🎊 新年快樂 🎊
+            </h1>
+            <h2 class="subtitle">
+                親愛嘅 <span class="highlight">Unmui</span>
+            </h2>
+            <p class="date">大年初一 · 馬年大吉</p>
+        </header>
+        
+        <!-- 跑馬場景 -->
+        <section class="race-track">
+            <div class="track-bg">
+                <div class="track-line"></div>
+            </div>
+            
+            <!-- 可愛馬公仔區 -->
+            <div class="cute-horses-gif">
+                <div class="horse-gif-container">
+                    <div class="animated-horse">🐴</div>
+                    <p class="horse-name">馬馬</p>
+                </div>
+                <div class="horse-gif-container">
+                    <div class="animated-horse horse-female">🐴💕</div>
+                    <p class="horse-name">Unmui</p>
+                </div>
+            </div>
+            
+            <!-- 愛心飄浮 -->
+            <div class="floating-hearts">
+                <span class="heart">💕</span>
+                <span class="heart">💗</span>
+                <span class="heart">💖</span>
+                <span class="heart">💝</span>
+                <span class="heart">💕</span>
+            </div>
+        </section>
+        
+        <!-- 祝福語區 -->
+        <section class="blessings">
+            <div class="blessing-card" data-aos="fade-up">
+                <div class="card-icon">🐴</div>
+                <h3>馬到功成</h3>
+                <p>願你新一年事事順利，心想事成！</p>
+            </div>
+            <div class="blessing-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-icon">💰</div>
+                <h3>馬上有錢</h3>
+                <p>財源滾滾嚟，荷包漲卜卜！</p>
+            </div>
+            <div class="blessing-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-icon">🌸</div>
+                <h3>健康平安喜樂</h3>
+                <p>身體健康，開心每一天！</p>
+            </div>
+        </section>
+        
+        <!-- 互動區 -->
+        <section class="interactive-section">
+            <button class="magic-btn" id="firework-btn">
+                🎆 放煙花
+            </button>
+            <button class="magic-btn" id="red-packet-btn">
+                🧧 搶紅包
+            </button>
+            <button class="magic-btn" id="blessing-btn">
+                💫 收祝福
+            </button>
+        </section>
+        
+        <!-- 署名 -->
+        <footer class="footer">
+            <p class="love-message">
+                💝 送給最愛嘅 Unmui 💝
+            </p>
+            <p class="signature">
+                — Alan ❤️
+            </p>
+        </footer>
+    </main>
+    
+    <!-- 祝福彈窗 -->
+    <div class="modal" id="blessing-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="blessing-text" id="random-blessing"></div>
+        </div>
+    </div>
+    
+    <!-- 炮仗裝飾 -->
+    <div class="firecrackers left-side">
+        <span>🧨</span><span>🧨</span><span>🧨</span>
+    </div>
+    <div class="firecrackers right-side">
+        <span>🧨</span><span>🧨</span><span>🧨</span>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
